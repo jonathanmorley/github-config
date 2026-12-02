@@ -18,7 +18,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Federate GitHub Token
-        uses: octo-sts/action@65c5d30a0bd46cc50446580b6c0ad05aa04f920e # main
+        uses: octo-sts/action@1f48d9f7c7986dc106a0cf831724798b34652559 # main
         id: octo-sts
         with:
           scope: jonathanmorley
