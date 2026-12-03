@@ -29,7 +29,7 @@ jobs:
         run: scripts/check-imports.sh
 
       - name: Federate GitHub Token
-        uses: octo-sts/action@e20cb22032b86109b53842c4565c391246824bf5 # main
+        uses: octo-sts/action@64b19f479202ef5540a8e74c1c8c074f29a4fe88 # main
         id: octo-sts
         with:
           scope: jonathanmorley
@@ -96,7 +96,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Federate GitHub Token
-        uses: octo-sts/action@e20cb22032b86109b53842c4565c391246824bf5 # main
+        uses: octo-sts/action@64b19f479202ef5540a8e74c1c8c074f29a4fe88 # main
         id: octo-sts
         with:
           scope: jonathanmorley
